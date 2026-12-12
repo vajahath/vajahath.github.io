@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: "Why I built Faint Signals"
 description: "An exploratory blog site, why I named it that, and why I wanted a dense newspaper-style layout."
 pubDate: "2026-04-26"
