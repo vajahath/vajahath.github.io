@@ -1,3 +1,8 @@
 allowBuilds:
   esbuild: true
   sharp: true
+
+# Security overrides for transitive deps (see `pnpm audit`).
+# Remove an entry once the direct dependency ships the patched version itself.
+overrides:
+  css-what: ^8.1.0
